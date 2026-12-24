@@ -1959,7 +1959,7 @@ function renderMemoryTimeline() {
         const photoWrap = document.createElement("div");
         photoWrap.className = "memory-photo-wrap";
         const img = document.createElement("img");
-        img.src = "Memories/" + item.image;
+        img.src = item.image;
         img.alt = "Memory dated " + date.textContent;
         img.loading = "lazy";
         img.onerror = function () {
